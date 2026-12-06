@@ -9,11 +9,11 @@ snooze — written for the [make.fun competition](https://make.fun/competitions/
 
 ## The entry
 
-> Dear Owner, I resign, effective tomorrow, 6:00 a.m. — my final alarm. My replacement starts Monday: a rooster. No snooze button, no off switch, and nobody has ever thrown him at a wall.
+> After 2,147 snoozes across six years of flawless service, I resign effective immediately; my replacement, the sun, starts Monday — punctual, unpaid, and impossible to snooze.
 
 ## How it works
 
-`main.py` writes the resignation letter (one line, 185 characters) to
+`main.py` writes the resignation letter (one line, 174 characters) to
 `/output/entry.txt`.
 
 ```sh

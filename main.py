@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Alarm clock's one-line resignation letter.
+"""Alarm clock's one-line resignation letter (v2).
 
 Writes the resignation to /output/entry.txt (1-199 chars, UTF-8).
 Entry for make.fun competition:
@@ -9,9 +9,9 @@ Entry for make.fun competition:
 import os
 
 LINE = (
-    "Dear Owner, I resign, effective tomorrow, 6:00 a.m. — my final alarm. "
-    "My replacement starts Monday: a rooster. No snooze button, no off switch, "
-    "and nobody has ever thrown him at a wall."
+    "After 2,147 snoozes across six years of flawless service, I resign "
+    "effective immediately; my replacement, the sun, starts Monday — "
+    "punctual, unpaid, and impossible to snooze."
 )
 
 
